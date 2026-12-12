@@ -2,26 +2,13 @@
 
 This is my personal website. Use this guide to add features while keeping the same stack, look, and patterns.
 
-## Architecture Overview
-- Static site: `index.html` + `assets/css/styles.css` + a few small content files.
-- Local preview: `npm run serve` (Python SimpleHTTPServer on http://localhost:8000).
+## Where changes belong
 
-## Languages & Tools
-- HTML, CSS, vanilla JavaScript (no framework/build step).
-- Node.js for the post generator; Python for local serving.
-- No external backend or database.
-
-## Design System & UI Patterns
-- Typography: Google Fonts Inter (300/400/600).
-- Layout: terminal-style top bar and command shortcuts.
-- Icons: Lucide inline SVGs; keep size ~24px in header buttons.
-- Colors: CSS custom properties in `assets/css/styles.css`; supports light/dark mode via `body.dark-mode`.
-- Components: badges, file headers, diff blocks; keep spacing and sizes consistent.
-- Keyboard: `i`/`t`/`b` for tab nav; `Cmd/Ctrl+K` to toggle command palette.
-
-## Security Considerations
-- External links should use `target="_blank" rel="noopener"` (already applied where rendered).
-- No secrets/keys in repo; commit info uses public GitHub APIs client-side.
+- The terminal lives in `assets/js/terminal.js`. Update the command and its search keywords together.
+- Project links also appear in `README.md`. Keep both destinations in sync.
+- External links use `target="_blank" rel="noopener"`.
+- Themes live in `assets/css/styles.css`. Check midnight and contrast on desktop and a phone-sized viewport.
+- The [README](README.md) has the local preview and keyboard smoke test. Also check Tab completion and Ctrl+L.
 
 ## Git Workflow
 - Branch from `main`; small, focused PRs.
@@ -34,21 +21,3 @@ This is my personal website. Use this guide to add features while keeping the sa
 - Reuse existing CSS tokens and classes; match spacing, sizes, and icon style.
 - Put images in `assets/images/`; follow `assets/images/README.md` for required icons (`favicon.png`, `apple-touch-icon.png`, `card.jpg`).
 - Keep Markdown concise; prefer lists; maintain consistent tone.
-
-## Common Tasks
-- Local preview: `npm run serve` and visit http://localhost:8000.
-- Styling tweaks: edit `assets/css/styles.css`; ensure dark mode parity.
-
-## Minimal Directory Map
-- `index.html` — app shell and terminal UI.
-- `assets/css/styles.css` — design tokens + components + dark mode.
-- `assets/images/` — icons/OG images (see README in folder).
-- `README.md` — short bio.
-
-## PR Checklist (for agents)
-- [ ] Matches existing design (typography, spacing, icons)
-- [ ] Light/dark mode verified
-- [ ] Keyboard shortcuts unaffected
-- [ ] Mobile layout OK
-- [ ] No unsafe HTML/scripts in Markdown
-- [ ] No new build/deps introduced without approval

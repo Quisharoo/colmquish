@@ -357,6 +357,7 @@ const commands = {
       return `
   <span class="bold white">projects:</span>
 
+  • <a href="https://github.com/Quisharoo/high-agency-engineering" target="_blank" rel="noopener">high agency engineering</a> <span class="muted">twelve principles written and maintained by AI agents with my input</span>
   • <a href="https://www.incremnt.app/" target="_blank" rel="noopener">INCREMNT</a> <span class="muted">strength training app for iPhone and Apple Watch</span>
     └ <a href="https://www.npmjs.com/package/incremnt" target="_blank" rel="noopener">INCREMNT CLI</a> <span class="muted">official terminal companion for the app</span>
   • <a href="https://www.scenr.ie/" target="_blank" rel="noopener">scenr</a> <span class="muted">Discover what's happening near you</span>
@@ -372,7 +373,7 @@ const commands = {
       const term = args.join(' ').toLowerCase();
       const searchable = [
         { cmd: 'whoami', keywords: ['colm', 'quish', 'engineering manager', 'dublin', 'ai', 'productivity', 'github'] },
-        { cmd: 'projects', keywords: ['incremnt', 'scenr', 'npm', 'cli', 'ai coach', 'journal', 'terminal'] },
+        { cmd: 'projects', keywords: ['high agency engineering', 'agents', 'philosophy', 'incremnt', 'scenr', 'npm', 'cli', 'ai coach', 'journal', 'terminal'] },
         { cmd: 'contact', keywords: ['linkedin', 'github', 'strava', 'social', 'profile', 'running'] },
       ];
       const matches = searchable.filter(s => s.keywords.some(k => k.includes(term) || term.includes(k)));
