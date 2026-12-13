@@ -37,12 +37,13 @@ body {
 
 a {
     color: var(--link);
-    text-decoration: underline;
-    text-underline-offset: 3px;
+    text-decoration: none;
 }
 
-a:hover {
-    color: var(--text);
+a:hover,
+a:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: 3px;
 }
 
 .muted, .dim { color: var(--dim); }
@@ -154,6 +155,12 @@ section h2 {
 section ul {
     list-style: none;
     margin-top: 2px;
+}
+
+/* hanging indent: wrapped lines line up after the bullet */
+section li {
+    padding-left: 2ch;
+    text-indent: -2ch;
 }
 
 section li::before {
