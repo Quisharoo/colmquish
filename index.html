@@ -38,22 +38,12 @@
     }
     </script>
 </head>
-<body class="theme-midnight">
-    <div class="terminal-wrapper">
-        <div class="terminal" id="terminal">
-            <div class="terminal-title">
-                <div class="title-buttons">
-                    <span class="title-btn close"></span>
-                    <span class="title-btn minimize"></span>
-                    <span class="title-btn maximize"></span>
-                </div>
-                <span class="title-text">~/colmquish <a href="https://github.com/Quisharoo" target="_blank" rel="noopener" class="title-link">github</a></span>
-                <div class="title-actions">
-                    <button class="help-btn" id="help-btn" aria-label="Show help">?</button>
-                </div>
-            </div>
-            <div class="terminal-body" id="terminal-body">
-                <main id="content">
+<body>
+    <header class="pane-title">
+        <span class="muted">⋮</span> <span class="title">colm quish</span> <span class="muted">|</span> <a href="https://github.com/Quisharoo/colmquish" target="_blank" rel="noopener">colmquish.com</a>
+    </header>
+    <div class="log" id="log">
+        <main id="content">
                     <section data-cmd="whoami" data-desc="who is colm quish">
                         <h1>Colm Quish</h1>
                         <p>engineering manager in Dublin, Ireland. i build small, useful software and keep the stack simple. i run long distances when i can.</p>
@@ -81,34 +71,27 @@
                         </ul>
                     </section>
                 </main>
-                <div id="output" role="log" aria-live="polite"></div>
-            </div>
-            <div class="terminal-input">
-                <span class="input-prompt">&gt;</span>
-                <form id="command-form" autocomplete="off">
-                    <input
-                        type="text"
-                        id="command-input"
-                        placeholder="type a command..."
-                        aria-label="Command input"
-                        spellcheck="false"
-                        autocapitalize="none"
-                        autocorrect="off"
-                    >
-                </form>
-            </div>
-            <div class="terminal-status">
-                <div class="status-center">
-                    <span class="status-hint">tab to complete · shift+tab to cycle themes</span>
-                </div>
-                <div class="status-right">
-                    <span class="status-item" id="status-time">--:--</span>
-                </div>
-            </div>
-        </div>
-
-        <nav class="command-shortcuts" id="command-shortcuts" aria-label="Commands"></nav>
+        <div id="output" role="log" aria-live="polite"></div>
     </div>
+    <form class="prompt" id="command-form" autocomplete="off">
+        <span class="prompt-mark" aria-hidden="true">›</span>
+        <input
+            type="text"
+            id="command-input"
+            placeholder="type a command, or help"
+            aria-label="Command"
+            spellcheck="false"
+            autocapitalize="none"
+            autocorrect="off"
+        >
+    </form>
+    <footer class="status">
+        <div class="status-line"><span class="green">engineering manager</span> <span class="muted">·</span> ~/dublin <span class="muted">·</span> <span id="status-last">whoami</span></div>
+        <div class="status-line muted">
+            <nav id="command-shortcuts" aria-label="Commands"></nav>
+            <span class="status-right"><span id="status-time">--:--</span> dublin</span>
+        </div>
+    </footer>
 
     <script src="assets/js/terminal.js"></script>
 </body>
