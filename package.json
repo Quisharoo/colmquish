@@ -1,17 +1,7 @@
 {
-  "name": "colmquish-website",
-  "version": "1.0.0",
-  "description": "Colm Quish's personal website",
-  "main": "index.html",
+  "name": "colmquish",
+  "private": true,
   "scripts": {
     "serve": "python3 -m http.server 8000"
-  },
-  "keywords": [
-    "personal-website",
-    "static-site"
-  ],
-  "author": "Colm Quish",
-  "license": "MIT",
-  "devDependencies": {},
-  "dependencies": {}
+  }
 }

@@ -1,26 +1,11 @@
-# Colm Quish
+# colmquish.com
 
-engineering manager in Dublin.
+my personal site, as a terminal. the content lives once, in `<main id="content">` in [index.html](index.html): without javascript that's the page, with it each section becomes a command.
 
-## whoami
-- based in Dublin, Ireland
-- public GitHub: [Quisharoo](https://github.com/Quisharoo)
-- LinkedIn: [colmquish](https://www.linkedin.com/in/colmquish/)
+## run it
 
-## projects
-- [high agency engineering](https://github.com/Quisharoo/high-agency-engineering) - twelve principles written and maintained by AI agents with my input
-- [INCREMNT](https://www.incremnt.app/) - strength training app for iPhone and Apple Watch
-  - [INCREMNT CLI](https://www.npmjs.com/package/incremnt) - official terminal companion for INCREMNT
-- [scenr](https://www.scenr.ie/) - Discover what's happening near you
+```sh
+npm run serve
+```
 
-## try the terminal locally
-
-Run `npm run serve` and open [localhost:8000](http://localhost:8000).
-Type `search agency`, then `projects`. The result should point to the
-same repository as the first link above. Press ↑ to recall the command
-and Shift+Tab to change the theme.
-
-## contact
-- [github](https://github.com/Quisharoo)
-- [linkedin](https://www.linkedin.com/in/colmquish/)
-- [strava](https://www.strava.com/athletes/52439165)
+open [localhost:8000](http://localhost:8000), type `help`, then `projects`. ↑ recalls a command, tab completes, shift+tab changes theme.
