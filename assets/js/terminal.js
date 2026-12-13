@@ -35,7 +35,7 @@ const commands = {};
 for (const section of sections) {
   commands[section.dataset.cmd] = {
     desc: section.dataset.desc,
-    fn: () => entry(section.cloneNode(true), { detail: `▸ read index.html#${section.dataset.cmd}` }),
+    fn: () => entry(section.cloneNode(true)),
   };
 }
 
@@ -143,13 +143,10 @@ function updateTime() {
 
 function boot() {
   append(entry(
-    `<span class="bold">∴ colm quish</span> <span class="muted">(colmquish.com)</span>
-<span class="muted">role:</span>      engineering manager
-<span class="muted">directory:</span> ~/dublin`,
+    `<span class="bold">∴</span> <span class="muted">type</span> ${cmd("help")}<span class="muted">, or pick a command below</span>`,
     { kind: "welcome" },
   ));
   append(commands.whoami.fn());
-  append(entry(`<span class="tip">Tip:</span> type ${cmd("help")}, or pick a command below.`, { kind: "dim" }));
 }
 
 document.addEventListener("DOMContentLoaded", () => {

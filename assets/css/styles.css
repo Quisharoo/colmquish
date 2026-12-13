@@ -15,9 +15,9 @@
     --dim: #8b8b8b;
     --link: #6cb6ff;
     --green: #7ee787;
-    --pink: #ff7ab6;
     --red: #ff5f57;
-    --pad: 48px;
+    /* side padding that keeps the log about 900px wide, bands still full width */
+    --pad: max(48px, calc((100vw - 900px) / 2));
     color-scheme: dark;
 }
 
@@ -48,12 +48,11 @@ a:hover {
 .muted, .dim { color: var(--dim); }
 .green { color: var(--green); }
 .bold { font-weight: 600; }
-.tip { color: var(--pink); font-weight: 600; }
 .cmd { color: var(--green); }
 
 /* ===== TITLE ===== */
 .pane-title {
-    padding: 14px 20px;
+    padding: 14px var(--pad);
     border-bottom: 1px solid #1f1f1f;
     font-weight: 600;
 }
@@ -74,7 +73,7 @@ a:hover {
 /* Each entry hangs off a bullet, like an agent's activity log. */
 .entry {
     position: relative;
-    margin: 18px var(--pad) 0;
+    margin: 12px var(--pad) 0;
     padding-left: 22px;
     white-space: pre-wrap;
     overflow-wrap: anywhere;
@@ -114,8 +113,8 @@ a:hover {
 
 /* The person's own commands sit on a full-width band. */
 .you {
-    margin-top: 18px;
-    padding: 10px var(--pad);
+    margin-top: 14px;
+    padding: 8px var(--pad);
     background: var(--band);
     white-space: pre-wrap;
 }
@@ -135,7 +134,7 @@ section {
 
 #content section {
     position: relative;
-    margin: 18px var(--pad) 0;
+    margin: 12px var(--pad) 0;
     padding-left: 22px;
 }
 
