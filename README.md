@@ -2,10 +2,21 @@
 
 My personal site at colmquish.com, a terminal you can type into.
 
-## how it works
+## run
 
-The content lives once, in `<main id="content">` in [index.html](index.html). [terminal.js](assets/js/terminal.js) turns each section into a command, so there's nothing to keep in sync and no build step.
+With npm and Python 3 installed, run
+
+```sh
+npm run serve
+```
+
+Open `http://localhost:8000`.
+
+## test
+
+Type `projects` and press Enter. Check that the project links appear.
+Disable JavaScript and reload. The same links should appear without typing.
 
 ## license
 
-MIT, see [LICENSE](LICENSE).
+[MIT](LICENSE)
